@@ -13,6 +13,7 @@ public class TaskRepository {
     public Task save(String title, String description) {
         Task newTask = new Task(nextId++, title, description);
         tasks.add(newTask);
+
         return newTask;
     }
 
